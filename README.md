@@ -10,7 +10,7 @@ players will see their market value at least double during the following season?
 | Folder / file | Content |
 |---|---|
 | `notebooks/` | One notebook per stage, run in order (see below) |
-| `src/` | Project code: `get_data.py` (downloads the raw data, run it once before the notebooks), `config.py` (paths, breakout thresholds, seasons) and `functions.py` (all project functions) |
+| `src/` | Project code: `get_data.py` (downloads the raw data, run it once before the notebooks, use a link release), `config.py` (paths, breakout thresholds, seasons) and `functions.py` (all project functions) |
 | `data/raw/` | Raw CSV files (not stored in the repository, see "Getting the data") |
 | `data/processed/` | Cleaned tables, created by `02_build_panel` (not stored in the repository) |
 | `output/tables/`, `output/figures/` | Every table (LaTeX) and figure (PDF) of the paper, created by the notebooks 02 to 04 (not stored in the repository) |
@@ -61,8 +61,10 @@ pip install -r requirements.txt
 python -m src.get_data               # download the raw data
 jupyter lab
 ```
-
+## Video presentation
+The ~15-minute recording is too large for the repository (> 100 MB).
+It is available here: [https://github.com/jonathanpacozzi-cmyk/breakout-players_FinalVersion/releases/download/presentation-v1/PresentationVideo_JonathanPacozzi.mp4](LIEN)
 
 ## Declaration of tools
 
-Generative AI tools and code assistants used are declared in the appendix of the paper.
+Generative AI tools used are declared in the appendix of the paper.
