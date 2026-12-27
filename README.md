@@ -63,8 +63,7 @@ jupyter lab
 ```
 ## Video presentation
 The ~15-minute recording is too large for the repository (> 100 MB).
-It is available here: [https://github.com/jonathanpacozzi-cmyk/breakout-players_FinalVersion/releases/download/presentation-v1/PresentationVideo_JonathanPacozzi.mp4](LIEN)
-
+It is available here: [Video presentation (MP4)](https://github.com/jonathanpacozzi-cmyk/breakout-players_FinalVersion/releases/download/presentation-v1/PresentationVideo_JonathanPacozzi.mp4)
 ## Paper
 The research paper is in [report/Pacozzi_breakout_report.pdf].
 
